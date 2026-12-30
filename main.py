@@ -22,6 +22,8 @@ this project demonstrates  the prectical implimentation of :
 """
 
 
+from interview_agent import MockInterviewAgent
+
 def print_Header():
     """
     Function Name : print_header
@@ -49,6 +51,17 @@ def main():
     
     print("This Project is design for practical understanding of AI Agent. \n")
 
-
+    #Accept Student Name 
+    student_name = input("Enter Student Name : ")
+    
+    #If Student Name is empty, use default name
+    
+    if student_name.strip() == "":
+        student_name = "aths"
+        
+    
+    #Create Object of Mock interviewAgent
+    agent = MockInterviewAgent(student_name)
+    
 if __name__ == "__main__":
     main()
