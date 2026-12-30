@@ -18,7 +18,7 @@ this project demonstrates  the prectical implimentation of :
 5. Interview Automation
 6. Report Generating
 7. Memory Through interview history
-============================================================================
+============================================================================    
 """
 
 
