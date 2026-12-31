@@ -62,7 +62,7 @@ def save_report(stude_name,report):
     #AI_Agent Added in file name
     
     filename = (
-        f"/reports"
+        f"reports/"
         f"AI_Agent_"
         f"{safe_name}_"
         f"interview_Report_"
